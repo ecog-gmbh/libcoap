@@ -1,4 +1,4 @@
 [submodule "ext/tinydtls"]
 	path = ext/tinydtls
-	url = https://github.com/eclipse/tinydtls.git
+	url = https://github.com/eclipse-tinydtls/tinydtls.git
     ignore = dirty
